@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hire in India — GRID Alternatives × Multiplier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --g9:#0d2b1a;--g8:#1a4a2e;--g7:#1f5c37;--g6:#2a7a49;--g5:#359e5e;--g4:#52c27c;--g2:#a8e6be;--g1:#d4f3e2;--g0:#edfaf8;
+  --sun:#f5a623;--sun-l:#fef3dc;
+  --ink:#0f1f15;--ink2:#3d5445;--ink3:#6b8a77;
+  --border:#d0e8da;--surface:#f6faf8;--white:#fff;
+  --r-sm:6px;--r-md:12px;--r-lg:20px;--r-xl:32px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--ink);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+
+nav{position:sticky;top:0;z-index:100;background:var(--g9);border-bottom:1px solid rgba(255,255,255,0.08)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;cursor:default}
+.nav-logo-badge{background:var(--g6);color:#fff;font-size:11px;font-weight:600;letter-spacing:.08em;padding:3px 8px;border-radius:4px;text-transform:uppercase}
+.nav-logo-sep{color:rgba(255,255,255,0.25);font-size:18px;margin:0 2px}
+.nav-logo-m{color:#fff;font-weight:600;font-size:15px}
+.nav-cta{background:var(--sun);color:var(--g9);font-weight:600;font-size:14px;padding:8px 18px;border-radius:6px;text-decoration:none;transition:opacity .15s}
+.nav-cta:hover{opacity:.88}
+
+.hero{background:linear-gradient(160deg,var(--g9) 0%,#173527 60%,#1e4a35 100%);padding:80px 2rem 90px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(53,158,94,0.18) 0%,transparent 70%);pointer-events:none}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(82,194,124,0.15);border:1px solid rgba(82,194,124,0.3);color:var(--g4);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:6px 16px;border-radius:100px;margin-bottom:28px}
+.hero-eyebrow-dot{width:6px;height:6px;background:var(--g4);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,5vw,60px);color:#fff;line-height:1.12;margin-bottom:20px;max-width:780px;margin-left:auto;margin-right:auto}
+.hero h1 em{font-style:italic;color:var(--g4)}
+.hero-sub{color:rgba(255,255,255,0.65);font-size:18px;max-width:560px;margin:0 auto 40px;font-weight:300}
+.btn-primary{background:var(--sun);color:var(--g9);font-weight:600;font-size:15px;padding:14px 28px;border-radius:8px;text-decoration:none;transition:transform .15s,opacity .15s;display:inline-block}
+.btn-primary:hover{opacity:.9;transform:translateY(-1px)}
+
+.stats-bar{background:var(--g0);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stats-inner{max-width:1100px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0}
+.stat-item{padding:28px 24px;text-align:center;border-right:1px solid var(--border)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:'DM Serif Display',serif;font-size:32px;color:var(--g7);line-height:1}
+.stat-label{font-size:13px;color:var(--ink2);margin-top:4px}
+
+.section{max-width:1100px;margin:0 auto;padding:72px 2rem}
+.section-tag{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--g5);margin-bottom:10px}
+.section-title{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,40px);color:var(--ink);line-height:1.2;margin-bottom:16px}
+.section-sub{font-size:17px;color:var(--ink2);max-width:640px;line-height:1.6;margin-bottom:48px}
+.divider{border:none;border-top:1px solid var(--border);margin:0}
+
+.overview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.ov-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px 24px}
+.ov-icon{width:40px;height:40px;background:var(--g1);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:20px}
+.ov-card h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.ov-card p{font-size:14px;color:var(--ink2);line-height:1.55}
+
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.info-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r-md);padding:20px 22px}
+.info-card h4{font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--g5);margin-bottom:8px}
+.info-card p{font-size:14px;color:var(--ink2);line-height:1.6}
+.info-card ul{font-size:14px;color:var(--ink2);line-height:1.6;padding-left:16px}
+.info-card li{margin-bottom:3px}
+.info-card.accent{background:var(--g0);border-color:var(--g2)}
+
+/* LEAVE TABLE */
+.leave-table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+.leave-table th{background:var(--g8);color:#fff;padding:10px 14px;text-align:left;font-weight:500;font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+.leave-table th:first-child{border-radius:8px 0 0 0}
+.leave-table th:last-child{border-radius:0 8px 0 0}
+.leave-table td{padding:11px 14px;border-bottom:1px solid var(--border);color:var(--ink2);vertical-align:top;line-height:1.5}
+.leave-table tr:last-child td{border-bottom:none}
+.leave-table tr:nth-child(even) td{background:var(--g0)}
+.leave-table .leave-type{font-weight:600;color:var(--ink)}
+.leave-table .leave-amt{font-weight:600;color:var(--g7);white-space:nowrap}
+
+/* TAX TABLE */
+.tax-table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+.tax-table th{background:var(--g8);color:#fff;padding:10px 14px;text-align:left;font-weight:500;font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+.tax-table th:first-child{border-radius:8px 0 0 0}
+.tax-table th:last-child{border-radius:0 8px 0 0}
+.tax-table td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--ink2);font-size:14px}
+.tax-table tr:last-child td{border-bottom:none}
+.tax-table tr:nth-child(even) td{background:var(--g0)}
+.tax-table .rate{font-weight:600;color:var(--g7)}
+
+/* HOLIDAYS */
+.holidays-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:4px}
+.hol-item{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hol-name{font-size:14px;font-weight:500;color:var(--ink)}
+.hol-date{font-size:12px;color:var(--ink3);white-space:nowrap}
+
+/* TIMELINE */
+.timeline{display:flex;flex-direction:column;gap:0;position:relative}
+.timeline::before{content:'';position:absolute;left:19px;top:0;bottom:0;width:2px;background:var(--g1)}
+.tl-step{display:flex;gap:24px;align-items:flex-start;padding-bottom:28px;position:relative}
+.tl-step:last-child{padding-bottom:0}
+.tl-dot{width:40px;height:40px;border-radius:50%;background:var(--g7);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;position:relative;z-index:1}
+.tl-content h4{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.tl-content p{font-size:14px;color:var(--ink2);line-height:1.55}
+.tl-badge{display:inline-block;background:var(--sun-l);color:#7a5200;font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-left:8px;vertical-align:middle}
+
+/* PRICING */
+.pricing-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media(max-width:700px){.pricing-layout{grid-template-columns:1fr}}
+.pricing-card{background:var(--g9);border-radius:var(--r-xl);padding:36px 32px;color:#fff}
+.pricing-label{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--g4);margin-bottom:10px}
+.pricing-model{font-family:'DM Serif Display',serif;font-size:28px;color:#fff;line-height:1.2;margin-bottom:14px}
+.pricing-detail{font-size:14px;color:rgba(255,255,255,0.6);line-height:1.6;margin-bottom:22px}
+.pricing-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.pricing-list li{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:rgba(255,255,255,0.75)}
+.pricing-list li::before{content:'✓';background:var(--g6);color:#fff;border-radius:50%;width:18px;height:18px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;margin-top:1px}
+.pricing-notes{display:flex;flex-direction:column;gap:14px}
+.pn-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:18px 20px}
+.pn-item h4{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.pn-item p{font-size:13px;color:var(--ink2);line-height:1.55}
+
+.trust-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;margin-top:36px}
+.trust-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r-lg);padding:24px 20px;text-align:center}
+.trust-num{font-family:'DM Serif Display',serif;font-size:36px;color:var(--g6);margin-bottom:4px}
+.trust-label{font-size:13px;color:var(--ink2)}
+
+.cta-section{background:linear-gradient(135deg,var(--g8) 0%,var(--g9) 100%);padding:72px 2rem;text-align:center}
+.cta-inner{max-width:680px;margin:0 auto}
+.cta-title{font-family:'DM Serif Display',serif;font-size:clamp(30px,4vw,46px);color:#fff;margin-bottom:16px}
+.cta-sub{color:rgba(255,255,255,0.65);font-size:17px;margin-bottom:36px}
+.cta-small{display:block;font-size:13px;color:rgba(255,255,255,0.4);margin-top:10px}
+
+footer{background:var(--g9);border-top:1px solid rgba(255,255,255,0.06);padding:28px 2rem;text-align:center}
+footer p{font-size:13px;color:rgba(255,255,255,0.3)}
+footer a{color:var(--g4);text-decoration:none}
+
+.subsection-title{font-family:'DM Serif Display',serif;font-size:20px;color:var(--g8);margin-bottom:8px;margin-top:40px}
+.subsection-desc{font-size:14px;color:var(--ink3);margin-bottom:16px}
+
+@media(max-width:640px){
+  .stats-inner{grid-template-columns:1fr 1fr}
+  .stat-item:nth-child(2){border-right:none}
+  .stat-item:nth-child(3){border-top:1px solid var(--border)}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <span class="nav-logo-badge">GRID Alternatives</span>
+      <span class="nav-logo-sep">×</span>
+      <span class="nav-logo-m">Multiplier EOR</span>
+    </div>
+    <a class="nav-cta" href="https://calendar.app.google/8cTqRH6VoxVx3DcL7" target="_blank">Book a Call →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">
+    <span class="hero-eyebrow-dot"></span>
+    Employer of Record · India
+  </div>
+  <h1>Hire your first employee in India — <em>compliantly</em>, in days.</h1>
+  <p class="hero-sub">Everything GRID Alternatives needs to know about hiring in India through Multiplier — benefits, compliance, payroll, and pricing.</p>
+  <a class="btn-primary" href="https://calendar.app.google/8cTqRH6VoxVx3DcL7" target="_blank">📅 Schedule a Demo</a>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item"><div class="stat-num">150+</div><div class="stat-label">Countries supported</div></div>
+    <div class="stat-item"><div class="stat-num">4.7★</div><div class="stat-label">Rating on G2</div></div>
+    <div class="stat-item"><div class="stat-num">24 hrs</div><div class="stat-label">To generate offer letter</div></div>
+    <div class="stat-item"><div class="stat-num">100+</div><div class="stat-label">Local India experts</div></div>
+    <div class="stat-item"><div class="stat-num">$0</div><div class="stat-label">Setup fees</div></div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="section">
+  <div class="section-tag">How it works</div>
+  <h2 class="section-title">What Multiplier does for GRID</h2>
+  <p class="section-sub">As the Employer of Record, Multiplier is the legal employer on paper — GRID Alternatives directs the employee's work day-to-day.</p>
+  <div class="overview-grid">
+    <div class="ov-card">
+      <div class="ov-icon">⚖️</div>
+      <h3>Legal employer in India</h3>
+      <p>Multiplier holds the employment contract and assumes legal liability — payroll compliance, tax filings, statutory benefits, and termination compliance.</p>
+    </div>
+    <div class="ov-card">
+      <div class="ov-icon">🏛️</div>
+      <h3>Own entity in India</h3>
+      <p>Multiplier has its own legal entity in India — no third-party relay. Direct accountability and faster processing.</p>
+    </div>
+    <div class="ov-card">
+      <div class="ov-icon">📋</div>
+      <h3>All statutory compliance</h3>
+      <p>PF, ESI, gratuity, statutory bonus, and leave — all administered end-to-end by Multiplier's local team.</p>
+    </div>
+    <div class="ov-card">
+      <div class="ov-icon">🖥️</div>
+      <h3>Self-service platform</h3>
+      <p>Both GRID's team and the employee get portal access — payslips, leave, approvals, tax docs (Form 16), and PF statements.</p>
+    </div>
+    <div class="ov-card">
+      <div class="ov-icon">🤝</div>
+      <h3>Dedicated support</h3>
+      <p>A dedicated Implementation Manager and Customer Success Manager assigned to GRID, plus 24/7 human support for the India employee.</p>
+    </div>
+    <div class="ov-card">
+      <div class="ov-icon">📈</div>
+      <h3>Built to scale</h3>
+      <p>Start with one hire in India. Add more across 150+ countries as GRID's global mission grows — no restructuring needed.</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- BENEFITS & COMPENSATION -->
+<div class="section">
+  <div class="section-tag">Benefits &amp; Compensation</div>
+  <h2 class="section-title">What your India employee receives</h2>
+  <p class="section-sub">Legally required protections plus locally competitive health coverage and leave — all managed by Multiplier.</p>
+
+  <div class="info-grid">
+    <div class="info-card accent">
+      <h4>Health Insurance</h4>
+      <p>Multiplier partners with <strong>ICICI</strong> for local health coverage. Three tiers — Bronze, Silver, and Gold — with options for Self, Self + Spouse + Children (up to 4), or Self + Spouse + Children + Parents.</p>
+    </div>
+    <div class="info-card accent">
+      <h4>Provident Fund (EPF)</h4>
+      <p>Mandatory retirement savings. Total contribution is 24% of basic + DA: employee contributes 12%, employer contributes 12% (8.33% to pension / EPS, 3.67% to EPF). Interest rate for FY 2025-26 is <strong>8.25% per annum</strong>. Basic pay must constitute at least 50% of gross CTC.</p>
+    </div>
+    <div class="info-card accent">
+      <h4>ESI (Employees' State Insurance)</h4>
+      <p>Mandatory for employees earning ₹21,000/month or less. Covers healthcare, sickness, and disablement. Employer contributes 3.25%, employee 0.75% — total 4%. Above the threshold, employer liability coverage is included through Multiplier's EOR model.</p>
+    </div>
+    <div class="info-card accent">
+      <h4>Gratuity</h4>
+      <p>Accrued and disbursed by Multiplier. Under updated labor codes, fixed-term employees are eligible after just <strong>1 year</strong> of service (previously 5 years for permanent staff). All dues must be settled within two working days of separation.</p>
+    </div>
+    <div class="info-card accent">
+      <h4>Overtime</h4>
+      <ul>
+        <li>Standard: 9 hrs/day, 48 hrs/week</li>
+        <li>Maximum (incl. overtime): 60 hrs/week</li>
+        <li>Max overtime per quarter: 50 hours</li>
+        <li>Rate: <strong>200% of regular pay</strong> (worker consent required)</li>
+      </ul>
+    </div>
+    <div class="info-card accent">
+      <h4>Salary Benchmarking</h4>
+      <p>Multiplier provides a salary calculator showing employer cost vs. employee take-home — including all statutory contributions. An offer guide with global salary scales is also available. Raises are set by GRID and updated in the platform.</p>
+    </div>
+    <div class="info-card accent">
+      <h4>Fringe Benefits Available</h4>
+      <ul>
+        <li>Meal / food vouchers (e.g. Sodexo)</li>
+        <li>Private life, health &amp; dental insurance</li>
+        <li>Education &amp; professional development reimbursements</li>
+        <li>Office equipment for remote work</li>
+        <li>Housing allowance or accommodation</li>
+      </ul>
+    </div>
+    <div class="info-card accent">
+      <h4>Long-term Incentives</h4>
+      <p>Multiplier supports ESOPs, RSUs, ESPPs, and other equity compensation structures. Taxability occurs at exercise (perquisite) and at sale (capital gains) — Multiplier can advise on structuring.</p>
+    </div>
+  </div>
+
+  <!-- LEAVE TABLE -->
+  <h3 class="subsection-title">Statutory Leave Entitlements</h3>
+  <p class="subsection-desc">Per the OSH Code 2020 and applicable state labor laws</p>
+  <div style="overflow-x:auto;border-radius:var(--r-md);border:1px solid var(--border)">
+    <table class="leave-table">
+      <thead>
+        <tr>
+          <th>Leave Type</th>
+          <th>Entitlement</th>
+          <th>Key Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="leave-type">Paid Annual Leave</td>
+          <td class="leave-amt">1 day per 20 days worked</td>
+          <td>Eligible after 180 days worked. Up to 30 days carry-forward; excess must be encashed. Pro-rata payout on termination.</td>
+        </tr>
+        <tr>
+          <td class="leave-type">Public Holidays</td>
+          <td class="leave-amt">8–15 days/year</td>
+          <td>3 compulsory national holidays (Republic Day, Independence Day, Gandhi Jayanti). Remaining from state-notified list. Work on holidays = double pay or compensatory off.</td>
+        </tr>
+        <tr>
+          <td class="leave-type">Sick Leave</td>
+          <td class="leave-amt">7–12 days/year</td>
+          <td>Medical certificate required for absences over 3 days. ESI-covered employees receive ~70% of wages from ESIC for up to 91 days of sickness.</td>
+        </tr>
+        <tr>
+          <td class="leave-type">Maternity Leave</td>
+          <td class="leave-amt">26 weeks (first 2 children)</td>
+          <td>12 weeks for third child onwards. Adoptive/commissioning mothers: 12 weeks. Includes nursing breaks and crèche access (50+ employee offices). Must have worked 80 days in prior 12 months.</td>
+        </tr>
+        <tr>
+          <td class="leave-type">Paternity Leave</td>
+          <td class="leave-amt">No statutory minimum (private)</td>
+          <td>Central Government employees: 15 paid days. Private sector: discretionary — many MNCs offer 2–4 weeks. Multiplier can advise on competitive practice.</td>
+        </tr>
+        <tr>
+          <td class="leave-type">Casual Leave</td>
+          <td class="leave-amt">7–12 days/year</td>
+          <td>For unforeseen personal matters. Cannot be carried forward or encashed. Typically taken in short durations (1–3 days).</td>
+        </tr>
+        <tr>
+          <td class="leave-type">Bereavement Leave</td>
+          <td class="leave-amt">3–7 days (discretionary)</td>
+          <td>Not nationally mandated but widely recognized. Covers immediate family. Multiplier can incorporate into the employment contract.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- HOLIDAYS -->
+  <h3 class="subsection-title">2026 Public Holidays in India</h3>
+  <p class="subsection-desc">12 nationally observed holidays</p>
+  <div class="holidays-grid">
+    <div class="hol-item"><span class="hol-name">New Year's Day</span><span class="hol-date">Thu, Jan 1</span></div>
+    <div class="hol-item"><span class="hol-name">Makara Sankranti</span><span class="hol-date">Wed, Jan 14</span></div>
+    <div class="hol-item"><span class="hol-name">Republic Day</span><span class="hol-date">Mon, Jan 26</span></div>
+    <div class="hol-item"><span class="hol-name">Holi</span><span class="hol-date">Tue, Mar 3</span></div>
+    <div class="hol-item"><span class="hol-name">Ugadi</span><span class="hol-date">Thu, Mar 19</span></div>
+    <div class="hol-item"><span class="hol-name">Ambedkar Jayanti / Tamil New Year</span><span class="hol-date">Tue, Apr 14</span></div>
+    <div class="hol-item"><span class="hol-name">Labor Day</span><span class="hol-date">Fri, May 1</span></div>
+    <div class="hol-item"><span class="hol-name">Eid-e-Milad</span><span class="hol-date">Thu, Sep 24</span></div>
+    <div class="hol-item"><span class="hol-name">Gandhi Jayanti</span><span class="hol-date">Fri, Oct 2</span></div>
+    <div class="hol-item"><span class="hol-name">Vijayadashami</span><span class="hol-date">Thu, Oct 22</span></div>
+    <div class="hol-item"><span class="hol-name">Christmas</span><span class="hol-date">Fri, Dec 25</span></div>
+    <div class="hol-item"><span class="hol-name">New Year's Eve</span><span class="hol-date">Thu, Dec 31</span></div>
+  </div>
+
+  <!-- TAX BRACKETS -->
+  <h3 class="subsection-title">India Income Tax Brackets (FY 2025-26)</h3>
+  <p class="subsection-desc">New tax regime is the default. Employees earning up to ₹12,75,000 (including standard deduction) pay zero tax. 4% health &amp; education cess applies on top.</p>
+  <div style="overflow-x:auto;border-radius:var(--r-md);border:1px solid var(--border);max-width:520px">
+    <table class="tax-table">
+      <thead>
+        <tr><th>Taxable Income (₹)</th><th>Tax Rate</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Up to 4,00,000</td><td class="rate">Nil</td></tr>
+        <tr><td>4,00,001 – 8,00,000</td><td class="rate">5%</td></tr>
+        <tr><td>8,00,001 – 12,00,000</td><td class="rate">10%</td></tr>
+        <tr><td>12,00,001 – 16,00,000</td><td class="rate">15%</td></tr>
+        <tr><td>16,00,001 – 20,00,000</td><td class="rate">20%</td></tr>
+        <tr><td>20,00,001 – 24,00,000</td><td class="rate">25%</td></tr>
+        <tr><td>Above 24,00,000</td><td class="rate">30%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- EMPLOYMENT LAW & COMPLIANCE -->
+<div class="section">
+  <div class="section-tag">Employment Law &amp; Compliance</div>
+  <h2 class="section-title">How employment works in India</h2>
+  <p class="section-sub">India is not at-will. Multiplier handles all compliance obligations so GRID never has to navigate local labor law alone.</p>
+
+  <div class="info-grid">
+    <div class="info-card">
+      <h4>Termination &amp; Notice</h4>
+      <p>During probation: up to 30 days notice. Post-probation: employer must give at least <strong>60 days notice</strong>. Multiplier manages compliant offboarding — final payroll, any required severance, and statutory filings. All dues settled within two working days of separation.</p>
+    </div>
+    <div class="info-card">
+      <h4>Employment Contracts</h4>
+      <p>Multiplier generates India-compliant employment contracts for every hire. Contracts can be reviewed before signing. Once terms of service are executed, a contract can be generated within 24 hours.</p>
+    </div>
+    <div class="info-card">
+      <h4>Who Owns What</h4>
+      <ul>
+        <li><strong>Multiplier owns:</strong> payroll compliance, tax filings, statutory benefits, contract compliance, termination process</li>
+        <li><strong>GRID retains:</strong> day-to-day management, performance reviews, work direction and deliverables</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h4>HR &amp; Employee Relations</h4>
+      <p>GRID's dedicated CSM coordinates with Multiplier's in-country India HR team for any escalations — including harassment claims handled per India's <strong>POSH Act</strong>.</p>
+    </div>
+    <div class="info-card">
+      <h4>Compliance Monitoring</h4>
+      <p>Multiplier's local India team monitors labor law changes and updates contracts and processes accordingly. 100+ APAC experts have processed millions in India payroll across thousands of employees.</p>
+    </div>
+    <div class="info-card">
+      <h4>Future Entity Transition</h4>
+      <p>If GRID establishes its own India entity later, the employee can be compliantly transitioned off Multiplier and rehired directly. Multiplier facilitates the move with no penalties.</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- PRICING -->
+<div class="section">
+  <div class="section-tag">Pricing</div>
+  <h2 class="section-title">Transparent, flat-fee model</h2>
+  <p class="section-sub">No percentage-of-salary markups. No surprise invoices. No setup fees.</p>
+  <div class="pricing-layout">
+    <div class="pricing-card">
+      <div class="pricing-label">What you pay</div>
+      <div class="pricing-model">Flat fee<br>per employee / month</div>
+      <div class="pricing-detail">Plus actual payroll cost and statutory contributions — always broken out separately, never bundled into a markup.</div>
+      <ul class="pricing-list">
+        <li>No setup fees</li>
+        <li>All platform tools included in base fee</li>
+        <li>Deposit returned at offboarding</li>
+        <li>Annual contracts; flexible arrangements available</li>
+      </ul>
+    </div>
+    <div class="pricing-notes">
+      <div class="pn-item">
+        <h4>Monthly invoice cycle</h4>
+        <p>Payroll funding invoice on the 1st of each month. Statutory reconciliation invoice on the 15th. Predictable and easy to budget.</p>
+      </div>
+      <div class="pn-item">
+        <h4>Deposit explained</h4>
+        <p>Multiplier carries the wage risk — they continue paying your employee even if a client payment is delayed. The deposit covers this and is fully refunded when the employee offboards.</p>
+      </div>
+      <div class="pn-item">
+        <h4>Salary calculator available</h4>
+        <p>Multiplier provides a tool to model employer cost vs. employee take-home in India — including all statutory contributions. Ask for a walkthrough during the demo.</p>
+      </div>
+      <div class="pn-item">
+        <h4>Payroll processed monthly</h4>
+        <p>India payroll runs monthly. Multiplier's local team manages all tax withholding, remittance, and filings in compliance with Indian tax law.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ONBOARDING TIMELINE -->
+<div class="section">
+  <div class="section-tag">Getting Started</div>
+  <h2 class="section-title">From decision to day one in ~1 week</h2>
+  <p class="section-sub">India has one of the fastest onboarding processes in Multiplier's global network.</p>
+  <div class="timeline">
+    <div class="tl-step">
+      <div class="tl-dot">1</div>
+      <div class="tl-content">
+        <h4>Sign terms of service <span class="tl-badge">Day 0</span></h4>
+        <p>GRID provides company EIN, legal name, address, and an authorized signatory. Multiplier prepares the terms of service for signature.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-dot">2</div>
+      <div class="tl-content">
+        <h4>Account activated &amp; offer letter generated <span class="tl-badge">Within 24 hrs</span></h4>
+        <p>GRID logs into the platform, enters role and compensation details, and generates a locally compliant India employment contract.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-dot">3</div>
+      <div class="tl-content">
+        <h4>Employee reviews &amp; signs <span class="tl-badge">Days 2–4</span></h4>
+        <p>The employee receives their contract, reviews it, and submits required documents (government ID, bank details, PF number) through the self-service portal.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-dot">4</div>
+      <div class="tl-content">
+        <h4>Payroll &amp; benefits set up <span class="tl-badge">Days 4–6</span></h4>
+        <p>Multiplier registers the employee for PF and ESI, activates the ICICI health plan (Bronze/Silver/Gold), and confirms payroll setup.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-dot">5</div>
+      <div class="tl-content">
+        <h4>Employee starts <span class="tl-badge">~Day 7</span></h4>
+        <p>Both GRID and the employee have full platform access. Leave management, timesheet tracking, and payslip generation are live from day one.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- TRUST -->
+<div style="background:var(--surface);padding:72px 0">
+  <div class="section" style="padding-top:0;padding-bottom:0">
+    <div class="section-tag" style="text-align:center">Why Multiplier</div>
+    <h2 class="section-title" style="text-align:center">Trusted by global teams</h2>
+    <p class="section-sub" style="text-align:center;margin-left:auto;margin-right:auto">PwC, Milwaukee Tools, MariaDB, Korn Ferry, Revolve — and thousands more across 150+ countries.</p>
+    <div class="trust-grid">
+      <div class="trust-card"><div class="trust-num">150+</div><div class="trust-label">Countries for EOR &amp; contractor management</div></div>
+      <div class="trust-card"><div class="trust-num">4.7/5</div><div class="trust-label">G2 rating from verified customers</div></div>
+      <div class="trust-card"><div class="trust-num">100+</div><div class="trust-label">Local experts in India &amp; APAC</div></div>
+      <div class="trust-card"><div class="trust-num">24/7</div><div class="trust-label">Human-based employee support</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="cta-inner">
+    <h2 class="cta-title">Ready to move forward?</h2>
+    <p class="cta-sub">Book a 30-minute call to walk through the salary calculator, see the platform live, and get your India hire moving.</p>
+    <a class="btn-primary" href="https://calendar.app.google/8cTqRH6VoxVx3DcL7" target="_blank">📅 Book a Demo Call</a>
+    <span class="cta-small">Pick a time that works — usually available same week</span>
+  </div>
+</div>
+
+<footer>
+  <p>Prepared for GRID Alternatives by <a href="https://www.usemultiplier.com/india" target="_blank">Multiplier</a> · May 2026 · Verify all details with Multiplier directly during the demo.</p>
+</footer>
+
+</body>
+</html>
